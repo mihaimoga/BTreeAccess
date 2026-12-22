@@ -1,4 +1,4 @@
-/* Copyright (C) 2014-2026 Stefan-Mihai MOGA
+/* Copyright (C) 2014-2027 Stefan-Mihai MOGA
 This file is part of BTreeAccess application developed by Stefan-Mihai MOGA.
 
 BTreeAccess is free software: you can redistribute it and/or modify it
@@ -497,7 +497,7 @@ namespace UnitTests
 			CVersionInfo info;
 			LoadFixture(info);
 
-			Assert::AreEqual(CString(_T("Copyright (C) 2014-2026 Stefan-Mihai MOGA")), Str(info.GetLegalCopyright()));
+			Assert::AreEqual(CString(_T("Copyright (C) 2014-2027 Stefan-Mihai MOGA")), Str(info.GetLegalCopyright()));
 		}
 
 		TEST_METHOD(GetLegalTrademarks_Fixture_ReturnsTheValueOfTheFirstLanguage)

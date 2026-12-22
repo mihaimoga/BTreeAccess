@@ -33,7 +33,7 @@ BEGIN
 			VALUE "FileDescription", "BTreeAccess unit test fixture"
 			VALUE "FileVersion", "1.2.3.4"
 			VALUE "InternalName", "UnitTests.dll"
-			VALUE "LegalCopyright", "Copyright (C) 2014-2026 Stefan-Mihai MOGA"
+			VALUE "LegalCopyright", "Copyright (C) 2014-2027 Stefan-Mihai MOGA"
 			VALUE "LegalTrademarks", "Fixture trademark"
 			VALUE "OriginalFilename", "UnitTests.dll"
 			VALUE "PrivateBuild", "Fixture private build"
